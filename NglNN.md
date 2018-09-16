@@ -25,11 +25,9 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 |GetMiniBatchSize|get current minibatch size.|
 |Forward|execute forward propagation. run neural network with input-value-array.you can get propagation output value array by GetOutput().|
 |Train|execute training. need input value array and teacher(ideal) output value array.|
-|GetLastTrainCost||
-|SaveJson||
-|LoadJson||
-|||
-|||
+|GetLastTrainCost|get learning error of last executed Train().|
+|SaveJson|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
+|LoadJson|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
 
 ## NglLayerBase Class
 
