@@ -54,79 +54,71 @@ layer base class. all layer classes have the following methods.
 ### NglReluLayer Class 
 activation layer. output size same as input size.<br>
 N-Input -> N-Output. <br>
-https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize)||
-|||
+|Initialize(inputSize)|initialize layer with input size. output size same as input.|
 
 
 ### NglSigmoidLayer　Class 
 activation layer. output size same as input size.<br>
 N-Input -> N-Output. <br>
-https://en.wikipedia.org/wiki/Sigmoid_function <br>
+https://en.wikipedia.org/wiki/Sigmoid_function
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize)||
-|||
+|Initialize(inputSize)|initialize layer with input size. output size same as input.|
 
 
 ### NglTanhLayer　Class 
 activation layer. output size same as input size.<br>
 N-Input -> N-Output. <br>
-hyperbolic tangent. <br>
+hyperbolic tangent.
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize)||
-|||
+|Initialize(inputSize)|initialize layer with input size. output size same as input.|
 
 
 ### NglSoftplusLayer　Class 
 activation layer. output size same as input size.<br>
 N-Input -> N-Output. <br>
-https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br>
- <br>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize)||
-|||
+|Initialize(inputSize)|initialize layer with input size. output size same as input.|
 
 
 ### NglSoftmaxLayer　Class 
 N-Input -> N-Output. <br>
-https://en.wikipedia.org/wiki/Softmax_function.<br>
- <br>
+https://en.wikipedia.org/wiki/Softmax_function.
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize)||
-|||
+|Initialize(inputSize)|initialize layer with input size. output size same as input.|
 
 
 ### NglAffineLayer Class 
 fully connected layer. <br>
-N-Input -> M-Output. <br>
+N-Input -> M-Output.
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |Initialize(<br>inputSize,<br>outputSize,<br>isRandomWeight<br>)||
-|||
 
 
 ### NglGruLayer Class 
 gated recurrent unit. <br>
 N-Input -> M-Output. <br>
-this is a kind of RNN. use previous foward propagation output (inner status).<br>
+this is a kind of RNN. use previous foward propagation output (inner status).
 
 |Method|Summary|
 |:--|:--|
@@ -139,7 +131,7 @@ this is a kind of RNN. use previous foward propagation output (inner status).<br
 CNN layer. <br>
 input, output and kernel are N-dimensional shape. <br>
 The N-dimensional shape is given by N element array. For example, the shape of 16×16 is Int Array {16, 16}. <br>
-Actually input and output are handled as one dimensional array.(16x16 -> 16*16=256 element) <br>
+Actually input and output are handled as one dimensional array.(16x16 -> 16*16=256 element)
 
 |Method|Summary|
 |:--|:--|
