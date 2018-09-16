@@ -52,47 +52,47 @@ layer base class. all layer classes have the following methods.
 
 
 ### NglReluLayer Class 
-activation layer. output size same as input size.<br>
+activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size same as input.|
+|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSigmoidLayer　Class 
-activation layer. output size same as input size.<br>
+activation layer. output size same is as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Sigmoid_function
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size same as input.|
+|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
 
 
 ### NglTanhLayer　Class 
-activation layer. output size same as input size.<br>
+activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 hyperbolic tangent.
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size same as input.|
+|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSoftplusLayer　Class 
-activation layer. output size same as input size.<br>
+activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size same as input.|
+|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSoftmaxLayer　Class 
@@ -102,7 +102,7 @@ https://en.wikipedia.org/wiki/Softmax_function.
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size same as input.|
+|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
 
 
 ### NglAffineLayer Class 
