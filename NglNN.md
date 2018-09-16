@@ -138,8 +138,8 @@ this is a kind of RNN. use previous foward propagation output (inner status).<br
 ### NglConvolutionalLayer Class 
 CNN layer. <br>
 input, output and kernel are N-dimensional shape. <br>
-The N-dimensional shape is given by N element array. For example, the shape of 16 × 16 is Int Array {16, 16}. <br>
-Actually input and output are handled as one dimensional array. <br>
+The N-dimensional shape is given by N element array. For example, the shape of 16×16 is Int Array {16, 16}. <br>
+Actually input and output are handled as one dimensional array.(16x16 -> 16*16=256 element) <br>
 
 |Method|Summary|
 |:--|:--|
