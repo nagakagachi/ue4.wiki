@@ -41,14 +41,61 @@ layer base class. all layer classes have the following methods.
 |GetWeight|get array of weight parameter. |
 |SetWeight|set weight parameter array.|
 
-### NglAffineLayer Class 
-
+### NglReluLayer Class 
 |Method|Summary|
 |:--|:--|
 |||
 |||
 |||
+
+### NglSigmoidLayer　Class 
+|Method|Summary|
+|:--|:--|
 |||
 |||
 |||
+
+### NglTanhLayer　Class 
+|Method|Summary|
+|:--|:--|
 |||
+|||
+|||
+
+### NglSoftplusLayer　Class 
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+
+### NglSoftmaxLayer　Class 
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+
+### NglAffineLayer Class 
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+
+### NglGruLayer Class 
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+
+### NglConvolutionalLayer Class 
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+
+
+
