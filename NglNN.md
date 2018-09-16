@@ -53,6 +53,7 @@ layer base class. all layer classes have the following methods.
 
 ### NglReluLayer Class 
 activation layer. output size same as input size.<br>
+N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br>
 
 |Method|Summary|
@@ -64,6 +65,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br>
 
 ### NglSigmoidLayer　Class 
 activation layer. output size same as input size.<br>
+N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Sigmoid_function <br>
 
 |Method|Summary|
@@ -75,6 +77,7 @@ https://en.wikipedia.org/wiki/Sigmoid_function <br>
 
 ### NglTanhLayer　Class 
 activation layer. output size same as input size.<br>
+N-Input -> N-Output. <br>
 hyperbolic tangent. <br>
 
 |Method|Summary|
@@ -86,6 +89,7 @@ hyperbolic tangent. <br>
 
 ### NglSoftplusLayer　Class 
 activation layer. output size same as input size.<br>
+N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br>
  <br>
 
@@ -97,6 +101,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br>
 
 
 ### NglSoftmaxLayer　Class 
+N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Softmax_function.<br>
  <br>
 
@@ -109,22 +114,24 @@ https://en.wikipedia.org/wiki/Softmax_function.<br>
 
 ### NglAffineLayer Class 
 fully connected layer. <br>
+N-Input -> M-Output. <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize, outputSize, isRandomWeight)||
+|Initialize(<br>inputSize,<br>outputSize,<br>isRandomWeight<br>)||
 |||
 
 
 ### NglGruLayer Class 
 gated recurrent unit. <br>
+N-Input -> M-Output. <br>
 this is a kind of RNN. use previous foward propagation output (inner status).<br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize(inputSize, outputSize, isRandomWeight)||
+|Initialize(<br>inputSize,<br>outputSize,<br>isRandomWeight<br>)||
 |||
 
 
@@ -132,6 +139,7 @@ this is a kind of RNN. use previous foward propagation output (inner status).<br
 CNN layer. <br>
 input, output and kernel are N-dimensional shape. <br>
 The N-dimensional shape is given by N element array. For example, the shape of 16 × 16 is Int Array {16, 16}. <br>
+Actually input and output are handled as one dimensional array. <br>
 
 |Method|Summary|
 |:--|:--|
