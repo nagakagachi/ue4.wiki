@@ -52,56 +52,56 @@ layer base class. all layer classes have the following methods.
 ### NglReluLayer Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglSigmoidLayer　Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglTanhLayer　Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglSoftplusLayer　Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglSoftmaxLayer　Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglAffineLayer Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglGruLayer Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
 ### NglConvolutionalLayer Class 
 |Method|Summary|
 |:--|:--|
-|||
+|Create|static method. create Instance of this class.|
 |||
 |||
 
