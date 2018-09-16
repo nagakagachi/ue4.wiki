@@ -29,7 +29,26 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 |SaveJson|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
 |LoadJson|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
 
-## NglLayerBase Class
+## Layer Classes
+### NglNeuralNetworkLayerBase Class
+layer base class. all layer classes have the following methods.
 
-## NglAffineLayer Class 
+|Method|Summary|
+|:--|:--|
+|NumInput|get input size.|
+|NumOutput|get output size.|
+|NumWeight|get number of weight parameter.|
+|GetWeight|get array of weight parameter. |
+|SetWeight|set weight parameter array.|
 
+### NglAffineLayer Class 
+
+|Method|Summary|
+|:--|:--|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
