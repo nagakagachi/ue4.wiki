@@ -23,7 +23,7 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 |GetL2RegularizationRate|get current L2 regularization rate|
 |SetMiniBatchSize|set minibatch size. default is 1. For example, if you set the mini batch size to 16, neural network parameter update is executed for each 16 times of Train method execution. Learning is stabilized by executing parameter update by multiple learning collectively.|
 |GetMiniBatchSize|get current minibatch size.|
-|Forward|execute forward propagation. run neural network with input-value-array.you can get propagation output value array by GetOutput().|
+|Forward|execute forward propagation. run neural network with input-value-array. you can get propagation output value array by GetOutput().|
 |Train|execute training. need input value array and teacher(ideal) output value array.|
 |GetLastTrainCost|get learning error of last executed Train().|
 |SaveJson|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
