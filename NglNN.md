@@ -14,14 +14,14 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 |NumInputLayerNeuron|get input size of layer stack. this is same as input size of first(index=0) layer.|
 |NumOutputLayerNeuron|get output size of layer stack. this is same as output size of last(index=NumLayer()-1) layer.|
 |ResetInnerState|reset inner states for all layers.This method is executed only for layers with internal state like GRU.|
-|SetToTrainMode||
-|SetToInferenceMode||
-|IsTrainMode||
-|SetLearningRate||
-|GetLearningRate||
-|SetL2RegularizationRate||
-|GetL2RegularizationRate||
-|SetMiniBatchSize||
+|SetToTrainMode|enable training. reserve and setup inner data for trainning.|
+|SetToInferenceMode|disable training. release internal memory reserved for training.|
+|IsTrainMode|whether training is enabled|
+|SetLearningRate|set learning rate. default is 0.001. learning proceeds faster if the value is increased, but the risk of divergence also increases.|
+|GetLearningRate|get current learning rate.|
+|SetL2RegularizationRate|set L2 regularization rate. default is 0.0. larger values ​​can suppress overfitting, but there is a possibility that expressiveness will be reduced.|
+|GetL2RegularizationRate|get current L2 regularization rate|
+|SetMiniBatchSize|set minibatch size. default is 1. For example, if you set the mini batch size to 16, neural network parameter update is executed for each 16 times of Train method execution. Learning is stabilized by executing parameter update by multiple learning collectively.|
 |GetMiniBatchSize||
 |Forward||
 |Train||
