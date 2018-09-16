@@ -37,6 +37,7 @@ then <br/>
 |SaveJson|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
 |LoadJson|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
 
+
 ## Layer Classes
 ### NglNeuralNetworkLayerBase Class
 layer base class. all layer classes have the following methods.
@@ -49,56 +50,89 @@ layer base class. all layer classes have the following methods.
 |GetWeight|get array of weight parameter. |
 |SetWeight|set weight parameter array.|
 
+
 ### NglReluLayer Class 
+activation layer. output size same as input size.<br/>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
+|Initialize||
 |||
-|||
+
 
 ### NglSigmoidLayer　Class 
+activation layer. output size same as input size.<br/>
+https://en.wikipedia.org/wiki/Sigmoid_function <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
+
 
 ### NglTanhLayer　Class 
+activation layer. output size same as input size.<br/>
+hyperbolic tangent. <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
+
 
 ### NglSoftplusLayer　Class 
+activation layer. output size same as input size.<br/>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br/>
+ <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
+
 
 ### NglSoftmaxLayer　Class 
+https://en.wikipedia.org/wiki/Softmax_function.<br/>
+ <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
+
 
 ### NglAffineLayer Class 
+fully connected layer. <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
+
 
 ### NglGruLayer Class 
+gated recurrent unit. <br/>
+this is a kind of RNN. use previous foward propagation output (inner status).<br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
 |||
 |||
 
+
 ### NglConvolutionalLayer Class 
+CNN layer. <br/>
+input, output and kernel are N-dimensional shape. <br/>
+shape is given by N-Element Array. <br/>
+
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
