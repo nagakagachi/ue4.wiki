@@ -3,11 +3,11 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 # NglNN Plugin
 
 ## NglSimpleLayerStackNN Class
-core class.<br/>
-create layer class and append to this class with AddLayer().<br/>
-> AddLayer(Affine), AddLayer(ReLU), AddLayer(Softmax)<br/>
+core class.<br>
+create layer class and append to this class with AddLayer().<br>
+> AddLayer(Affine), AddLayer(ReLU), AddLayer(Softmax)<br>
 
-then <br/>
+then <br>
 
 > input -> Affine -> ReLU -> Softmax -> output.
 
@@ -52,91 +52,91 @@ layer base class. all layer classes have the following methods.
 
 
 ### NglReluLayer Class 
-activation layer. output size same as input size.<br/>
-https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br/>
+activation layer. output size same as input size.<br>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks) <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|Initialize||
+|Initialize(inputSize)||
 |||
 
 
 ### NglSigmoidLayer　Class 
-activation layer. output size same as input size.<br/>
-https://en.wikipedia.org/wiki/Sigmoid_function <br/>
+activation layer. output size same as input size.<br>
+https://en.wikipedia.org/wiki/Sigmoid_function <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize)||
 |||
 
 
 ### NglTanhLayer　Class 
-activation layer. output size same as input size.<br/>
-hyperbolic tangent. <br/>
+activation layer. output size same as input size.<br>
+hyperbolic tangent. <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize)||
 |||
 
 
 ### NglSoftplusLayer　Class 
-activation layer. output size same as input size.<br/>
-https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br/>
- <br/>
+activation layer. output size same as input size.<br>
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus <br>
+ <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize)||
 |||
 
 
 ### NglSoftmaxLayer　Class 
-https://en.wikipedia.org/wiki/Softmax_function.<br/>
- <br/>
+https://en.wikipedia.org/wiki/Softmax_function.<br>
+ <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize)||
 |||
 
 
 ### NglAffineLayer Class 
-fully connected layer. <br/>
+fully connected layer. <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize, outputSize, isRandomWeight)||
 |||
 
 
 ### NglGruLayer Class 
-gated recurrent unit. <br/>
-this is a kind of RNN. use previous foward propagation output (inner status).<br/>
+gated recurrent unit. <br>
+this is a kind of RNN. use previous foward propagation output (inner status).<br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(inputSize, outputSize, isRandomWeight)||
 |||
 
 
 ### NglConvolutionalLayer Class 
-CNN layer. <br/>
-input, output and kernel are N-dimensional shape. <br/>
-shape is given by N-Element Array. <br/>
+CNN layer. <br>
+input, output and kernel are N-dimensional shape. <br>
+The N-dimensional shape is given by N element array. For example, the shape of 16 × 16 is Int Array {16, 16}. <br>
 
 |Method|Summary|
 |:--|:--|
 |Create|static method. create Instance of this class.|
-|||
+|Initialize(<br>inputShape,<br>outputShape,<br>kernelShape,<br>strideShape,<br>isRandomWeight<br>)||
 |||
 
 
