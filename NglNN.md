@@ -4,7 +4,7 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 
 ## NglSimpleLayerStackNN Class
 core class.<br>
-create layer class and append to this class with AddLayer().<br>
+create a layer class and add it to this class with the AddLayer method.<br>
 > AddLayer(Affine), AddLayer(ReLU), AddLayer(Softmax)<br>
 
 then <br>
