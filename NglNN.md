@@ -107,16 +107,18 @@ https://en.wikipedia.org/wiki/Softmax_function.
 
 ### NglAffineLayer Class 
 fully connected layer. <br>
-N-Input -> M-Output.
+N-Input -> M-Output.<br>
+this layer has weight matrix *W*, and multiplies the input data by W to calculate the output data.<br>
+output[*outputSize*] = W * input[*inputSize*] .
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|this layer has a weight matrix *W*, and multiplies the input data by W to calculate the output data.<br>output[*outputSize*] = W * input[*inputSize*] . <br>if *isRandomWeight* is true, weight is initialized with a random(He normal initialization).|
+|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if *isRandomWeight* is true, weight is initialized with a random(*He* normal initialization).|
 
 
 ### NglGruLayer Class 
-Gated Recurrent Unit.
+Gated Recurrent Unit. <br>
 N-Input -> M-Output. <br>
 this is a kind of RNN used for time series prediction. <br>
 this class is almost the same as AffineLayer, but it retains additional weights and inner state for recursive propagation.<br>
@@ -126,14 +128,14 @@ https://en.wikipedia.org/wiki/Gated_recurrent_unit
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)||
+|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if isRandomWeight is true, weight is initialized with a random(*He* normal initialization).|
 
 
 ### NglConvolutionalLayer Class 
 CNN layer. <br>
 input, output and kernel are N-dimensional shape. <br>
-The N-dimensional shape is given by N element array. For example, the shape of 16×16 is Int Array {16, 16}. <br>
-Actually input and output are handled as one dimensional array.(16x16 -> 16*16=256 element)<br>
+N-dimensional shape is given by N-element array. For example, the shape of 16×16 is Int Array {16, 16}. <br>
+actually input and output are handled as one dimensional array(16x16 -> 16*16=256 element). The same applies to result of NumInput() and NumOutput().<br>
 https://en.wikipedia.org/wiki/Convolutional_neural_network
 
 |Method|Summary|
