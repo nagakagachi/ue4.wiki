@@ -4,8 +4,9 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 
 ## TOC
 - [Class Reference](#class-reference)
-    - [NglSimpleLayerStackNN](#nglsimplelayerstacknn-class)
-    - [Layer Classes](#layer-classes)]
+    - [Core Class](#core-class)
+        - [NglSimpleLayerStackNN](#nglsimplelayerstacknn-class)
+    - [Layer Classes](#layer-classes)
         - [NglNeuralNetworkLayerBase](#nglneuralnetworklayerbase-class)
         - [NglReluLayer](#nglrelulayer-class)
         - [NglSigmoidLayer](#nglsigmoidlayer-class)
@@ -17,7 +18,8 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
         - [NglConvolutionalLayer](#nglconvolutionallayer-class)
 
 ## Class Reference
-### NglSimpleLayerStackNN Class
+### Core Class
+#### NglSimpleLayerStackNN Class
 Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.
 
 |Method|Summary|
