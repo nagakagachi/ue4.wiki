@@ -141,7 +141,7 @@ https://en.wikipedia.org/wiki/Convolutional_neural_network
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output.|
+|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output. <br><br>*kernelRadiusShape* is the radius of the kernel. If 2x2 is specified for the radius, it becomes 3x3 kernel. If 3x2x1 is specified as the radius, it becomes a 5x3x1 kernel. The number of dimensions of *kernelRadiusShape* should match *InputShape*.<br> The number of kernels in CNN is determined by the number of dimensions of *inputShape* and *outputShape*. For example, if *inputShape* = 16x16, *outputShape* = 14x14x3, *kernelRadiusShape* = 3x3, there are 3 5x5 kernels.|
 
 
 
