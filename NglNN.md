@@ -141,7 +141,7 @@ https://en.wikipedia.org/wiki/Convolutional_neural_network
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)||
+|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output.|
 
 
 
