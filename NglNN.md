@@ -2,6 +2,20 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 
 # NglNN Plugin
 
+## TOC
+- [Class Reference](#class-reference)
+    - [NglSimpleLayerStackNN](#nglsimplelayerstacknn-class)
+    - [Layer Classes](#layer-classes)]
+        - [NglNeuralNetworkLayerBase](#nglneuralnetworklayerbase-class)
+        - [NglReluLayer](#nglrelulayer-class)
+        - [NglSigmoidLayer](#nglsigmoidlayer-class)
+        - [NglTanhLayer](#ngltanhlayer-class)
+        - [NglSoftplusLayer](#nglsoftpluslayer-class)
+        - [NglSoftmaxLayer](#nglsoftmaxlayer-class)
+        - [NglAffineLayer](#nglaffinelayer-class)
+        - [NglGruLayer](#nglgrulayer-class)
+        - [NglConvolutionalLayer](#nglconvolutionallayer-class)
+
 ## Class Reference
 ### NglSimpleLayerStackNN Class
 Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.
@@ -56,7 +70,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-#### NglSigmoidLayer　Class 
+#### NglSigmoidLayer Class 
 activation layer. output size same is as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Sigmoid_function
@@ -67,7 +81,7 @@ https://en.wikipedia.org/wiki/Sigmoid_function
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-#### NglTanhLayer　Class 
+#### NglTanhLayer Class 
 activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 hyperbolic tangent.
@@ -78,7 +92,7 @@ hyperbolic tangent.
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-#### NglSoftplusLayer　Class 
+#### NglSoftplusLayer Class 
 activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
@@ -89,7 +103,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-#### NglSoftmaxLayer　Class 
+#### NglSoftmaxLayer Class 
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Softmax_function.
 
@@ -135,7 +149,7 @@ https://en.wikipedia.org/wiki/Convolutional_neural_network
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output. <br><br>*kernelRadiusShape* is the radius of the kernel. If 2x2 is specified for the radius, it becomes 3x3 kernel. If 3x2x1 is specified as the radius, it becomes a 5x3x1 kernel. The number of dimensions of *kernelRadiusShape* should match *InputShape*.<br> The number of kernels in CNN is determined by the number of dimensions of *inputShape* and *outputShape*. for example, if *inputShape*=16x16, *outputShape*=14x14x3, three kernels are created. in the case of *inputShape*=16×16, *outputShape*=14×14×6, it becomes 6. <br><br>*strideShape* is the step size of kernel movement in each dimension. the number of dimensions of *kernelRadiusShape* should match *Input Shape*.　if you want to apply the kernel shifted by 1 element in the x direction and 2 elements in the y direction for 2 dimensional input, specify 1x2 as *strideShape*.<br><br>if *isRandomWeight* is true, weights of kernel are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
+|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output. <br><br>*kernelRadiusShape* is the radius of the kernel. If 2x2 is specified for the radius, it becomes 3x3 kernel. If 3x2x1 is specified as the radius, it becomes a 5x3x1 kernel. The number of dimensions of *kernelRadiusShape* should match *InputShape*.<br> The number of kernels in CNN is determined by the number of dimensions of *inputShape* and *outputShape*. for example, if *inputShape*=16x16, *outputShape*=14x14x3, three kernels are created. in the case of *inputShape*=16×16, *outputShape*=14×14×6, it becomes 6. <br><br>*strideShape* is the step size of kernel movement in each dimension. the number of dimensions of *kernelRadiusShape* should match *Input Shape*. if you want to apply the kernel shifted by 1 element in the x direction and 2 elements in the y direction for 2 dimensional input, specify 1x2 as *strideShape*.<br><br>if *isRandomWeight* is true, weights of kernel are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 
 
