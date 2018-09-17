@@ -13,7 +13,7 @@ then <br>
 
 |Method|Summary|
 |:--|:--|
-|AddLayer( *layerClassObject* )|append layer to output-side of layer stack.|
+|AddLayer( *layerClassObject* )|Add a layer object. Layers are added to the output side of the layer stack. The added layer is a new output layer.|
 |RemoveLayer( *layerIndex* )|remove layer with index.|
 |NumLayer()|get layer count.|
 |GetLayer( *layerIndex* )|get layer with index.return is UNglNeuralNetworkLayerBase.|
