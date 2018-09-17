@@ -2,18 +2,13 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 
 # NglNN Plugin
 
-## NglSimpleLayerStackNN Class
-core class.<br>
-create a layer class and add it to this class with the AddLayer method.<br>
-> AddLayer(Affine), AddLayer(ReLU), AddLayer(Softmax)<br>
-
-then <br>
-
-> input -> Affine -> ReLU -> Softmax -> output.
+## Class Reference
+### NglSimpleLayerStackNN Class
+Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.
 
 |Method|Summary|
 |:--|:--|
-|AddLayer( *layerClassObject* )|Add a layer object. Layers are added to the output side of the layer stack. The added layer is a new output layer.|
+|AddLayer( *layerClass* )|Add a layer instance. Layers are added to the output side of the layer stack. The added layer is a new output layer.|
 |RemoveLayer( *layerIndex* )|remove layer with index.|
 |NumLayer()|get layer count.|
 |GetLayer( *layerIndex* )|get layer with index.return is UNglNeuralNetworkLayerBase.|
@@ -37,9 +32,8 @@ then <br>
 |SaveJson( *jsonFilePath* )|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
 |LoadJson( *jsonFilePath* )|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
 
-
-## Layer Classes
-### NglNeuralNetworkLayerBase Class
+### Layer Classes
+#### NglNeuralNetworkLayerBase Class
 layer base class. all layer classes have the following methods.
 
 |Method|Summary|
@@ -51,7 +45,7 @@ layer base class. all layer classes have the following methods.
 |SetWeight(*weightArray*)|set weight parameter array.|
 
 
-### NglReluLayer Class 
+#### NglReluLayer Class 
 activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
@@ -62,7 +56,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-### NglSigmoidLayer　Class 
+#### NglSigmoidLayer　Class 
 activation layer. output size same is as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Sigmoid_function
@@ -73,7 +67,7 @@ https://en.wikipedia.org/wiki/Sigmoid_function
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-### NglTanhLayer　Class 
+#### NglTanhLayer　Class 
 activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 hyperbolic tangent.
@@ -84,7 +78,7 @@ hyperbolic tangent.
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-### NglSoftplusLayer　Class 
+#### NglSoftplusLayer　Class 
 activation layer. output size is same as input size.<br>
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
@@ -95,7 +89,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-### NglSoftmaxLayer　Class 
+#### NglSoftmaxLayer　Class 
 N-Input -> N-Output. <br>
 https://en.wikipedia.org/wiki/Softmax_function.
 
@@ -105,7 +99,7 @@ https://en.wikipedia.org/wiki/Softmax_function.
 |Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
-### NglAffineLayer Class 
+#### NglAffineLayer Class 
 fully connected layer. <br>
 N-Input -> M-Output.<br>
 this layer has weight matrix *W*, and multiplies the input data by W to calculate the output data.<br>
@@ -117,7 +111,7 @@ output[*outputSize*] = W * input[*inputSize*] .
 |Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 
-### NglGruLayer Class 
+#### NglGruLayer Class 
 Gated Recurrent Unit. <br>
 N-Input -> M-Output. <br>
 this is a kind of RNN used for time series prediction. <br>
@@ -131,7 +125,7 @@ https://en.wikipedia.org/wiki/Gated_recurrent_unit
 |Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 
-### NglConvolutionalLayer Class 
+#### NglConvolutionalLayer Class 
 CNN layer. <br>
 input, output and kernel are N-dimensional shape. <br>
 N-dimensional shape is given by N-element array. For example, the shape of 16×16 is Int Array {16, 16}. <br>
