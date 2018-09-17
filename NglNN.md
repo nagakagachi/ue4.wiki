@@ -13,10 +13,10 @@ then <br>
 
 |Method|Summary|
 |:--|:--|
-|AddLayer( layerClassObject )|append layer to output-side of layer stack.|
-|RemoveLayer( layerIndex )|remove layer with index.|
+|AddLayer( *layerClassObject* )|append layer to output-side of layer stack.|
+|RemoveLayer( *layerIndex* )|remove layer with index.|
 |NumLayer()|get layer count.|
-|GetLayer( layerIndex )|get layer with index.return is UNglNeuralNetworkLayerBase.|
+|GetLayer( *layerIndex* )|get layer with index.return is UNglNeuralNetworkLayerBase.|
 |Cleanup()|remove all layer and reset inner status.|
 |GetOutput()|get output value array.|
 |NumInputLayerNeuron()|get input size of layer stack. this is same as input size of first(index=0) layer.|
@@ -25,17 +25,17 @@ then <br>
 |SetToTrainMode()|enable training. reserve and setup inner data for trainning.|
 |SetToInferenceMode()|disable training. release internal memory reserved for training.|
 |IsTrainMode()|whether training is enabled|
-|SetLearningRate( rate )|set learning rate. default is 0.001. learning proceeds faster if the value is increased, but the risk of divergence also increases.|
+|SetLearningRate( *rate* )|set learning rate. default is 0.001. learning proceeds faster if the value is increased, but the risk of divergence also increases.|
 |GetLearningRate()|get current learning rate.|
-|SetL2RegularizationRate( rate )|set L2 regularization rate. default is 0.0. larger values ​​can suppress overfitting, but there is a possibility that expressiveness will be reduced.|
+|SetL2RegularizationRate( *rate* )|set L2 regularization rate. default is 0.0. larger values ​​can suppress overfitting, but there is a possibility that expressiveness will be reduced.|
 |GetL2RegularizationRate()|get current L2 regularization rate|
-|SetMiniBatchSize( size )|set minibatch size. default is 1. For example, if you set the mini batch size to 16, neural network parameter update is executed for each 16 times of Train method execution. Learning is stabilized by executing parameter update by multiple learning collectively.|
+|SetMiniBatchSize( *size* )|set minibatch size. default is 1. For example, if you set the mini batch size to 16, neural network parameter update is executed for each 16 times of Train method execution. Learning is stabilized by executing parameter update by multiple learning collectively.|
 |GetMiniBatchSize()|get current minibatch size.|
-|Forward( inputValueArray )|execute forward propagation. run neural network with input-value-array. you can get propagation output value array by GetOutput().|
-|Train(<br>inputValueArray,<br>teacherValueArray<br>)|execute training. need input value array and teacher(ideal) output value array.|
+|Forward( *inputValueArray* )|execute forward propagation. run neural network with input-value-array. you can get propagation output value array by GetOutput().|
+|Train(<br>*inputValueArray*,<br>*teacherValueArray*<br>)|execute training. need input value array and teacher(ideal) output value array.|
 |GetLastTrainCost()|get learning error of last executed Train().|
-|SaveJson( jsonFilePath )|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
-|LoadJson( jsonFilePath )|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
+|SaveJson( *jsonFilePath* )|save neural network structure and learned parameters to JSON. default output directory-path is "ProjectSavedDir"|
+|LoadJson( *jsonFilePath* )|construct neural network structure and load parameters from JSON. default input directory-path is "ProjectSavedDir"|
 
 
 ## Layer Classes
@@ -48,7 +48,7 @@ layer base class. all layer classes have the following methods.
 |NumOutput()|get output size.|
 |NumWeight()|get number of weight parameter.|
 |GetWeight()|get array of weight parameter. |
-|SetWeight(weightArray)|set weight parameter array.|
+|SetWeight(*weightArray*)|set weight parameter array.|
 
 
 ### NglReluLayer Class 
@@ -59,7 +59,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
+|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSigmoidLayer　Class 
@@ -70,7 +70,7 @@ https://en.wikipedia.org/wiki/Sigmoid_function
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
+|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
 ### NglTanhLayer　Class 
@@ -81,7 +81,7 @@ hyperbolic tangent.
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
+|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSoftplusLayer　Class 
@@ -92,7 +92,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
+|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
 ### NglSoftmaxLayer　Class 
@@ -102,7 +102,7 @@ https://en.wikipedia.org/wiki/Softmax_function.
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(inputSize)|initialize layer with input size. output size is same as input.|
+|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
 
 
 ### NglAffineLayer Class 
@@ -112,20 +112,21 @@ N-Input -> M-Output.
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>inputSize,<br>outputSize,<br>isRandomWeight<br>)||
+|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|this layer has a weight matrix *W*, and multiplies the input data by W to calculate the output data.<br>output[*outputSize*] = W * input[*inputSize*] . <br>if *isRandomWeight* is true, weight is initialized with a random(He normal initialization).|
 
 
 ### NglGruLayer Class 
 Gated Recurrent Unit.
 N-Input -> M-Output. <br>
-this is a kind of RNN. use previous foward propagation output (inner status).<br>
+this is a kind of RNN used for time series prediction. <br>
+this class is almost the same as AffineLayer, but it retains additional weights and inner state for recursive propagation.<br>
+to reset inner state, use ResetInnerState method of NglSimpleLayerStackNN.<br>
 https://en.wikipedia.org/wiki/Gated_recurrent_unit
 
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>inputSize,<br>outputSize,<br>isRandomWeight<br>)||
-|||
+|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)||
 
 
 ### NglConvolutionalLayer Class 
@@ -138,8 +139,7 @@ https://en.wikipedia.org/wiki/Convolutional_neural_network
 |Method|Summary|
 |:--|:--|
 |Create()|static method. create Instance of this class.|
-|Initialize(<br>inputShape,<br>outputShape,<br>kernelShape,<br>strideShape,<br>isRandomWeight<br>)||
-|||
+|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)||
 
 
 
