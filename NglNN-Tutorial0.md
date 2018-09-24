@@ -63,7 +63,7 @@ Run the **Training function** in the **Tick** event and display the result of **
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_0_%E8%A9%B3%E7%B4%B0B.png )
 <br><br>
 
-Finally, in the EndPlay event, save neuralNetwork's layer structure and learning parameters in the JSON file. In this example, it is saved as file test01.json in the "Saved" folder.
+Finally, in the EndPlay event, save neuralNetwork's layer structure and learning parameters in the JSON file. In this example, it is saved as file "test01.json" in the "Saved" folder.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/09_EndPlay%E3%81%A7NN%E3%82%92Json%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B.png )
 <br><br>
