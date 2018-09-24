@@ -1,6 +1,6 @@
 # Approximation of XOR function
 
-Let's approximate the XOR function using the neural network plug-in. <br> In this tutorial, LevelBlueprint maintains neural network objects and performs learning.<br><br>
+Let's approximate the XOR function using the neural network plug-in. <br> XOR is a function that outputs 0 if the two inputs are the same, 1 if it is not. <br> In this tutorial, LevelBlueprint maintains neural network objects and performs learning.<br><br>
 
 Add a variable to the level blue print. The variable name is arbitrary, but this time it is "neuralNetwork".
 
