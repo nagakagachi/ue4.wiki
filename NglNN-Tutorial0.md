@@ -83,4 +83,6 @@ Eventually I will learn the same output as XOR.
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/12_%E5%AE%9F%E8%A1%8C%E5%BE%8C%E6%9C%9F.png)
 <br><br>
 
+With this you can learn XOR. <br><br>
 
+Various functions can be learned by appropriately preparing the structure and input of the network and corresponding teacher data.
