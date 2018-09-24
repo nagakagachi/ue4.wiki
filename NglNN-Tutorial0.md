@@ -37,6 +37,7 @@ Add "Training" function to LevelBlueprint. The Training function creates two flo
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/05_XOR%E3%82%92%E5%AD%A6%E7%BF%92%E3%81%99%E3%82%8BTraining%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
 <br><br>
 
+Add "PredictionTest" function to LevelBlueprint and implement processing to calculate XOR in neural network. The PredictionTest function takes two inputs and executes the Forward function of the neural network with argument converted to an array as an argument. Then we obtain the output of the neural network with the GetOutput function and set it to the return value of the function.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/06_XOR%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E5%8F%97%E3%81%91%E5%8F%96%E3%81%A3%E3%81%A6NN%E3%81%A7%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8BPredictionTest%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
 <br><br>
