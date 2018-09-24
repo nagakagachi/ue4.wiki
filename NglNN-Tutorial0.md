@@ -1,18 +1,52 @@
 # Approximation of XOR function
 
+Let's approximate the XOR function using the neural network plug-in. <br> In this tutorial we will have a level blue print with a neural network object to learn.<br><br>
+
+Add a variable to the level blue print. The variable name is arbitrary, but this time it is "neuralNetwork".
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/00_%E3%83%AC%E3%83%99%E3%83%AB%E3%83%96%E3%83%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AB%E5%A4%89%E6%95%B0%E3%82%92%E8%BF%BD%E5%8A%A0.png )
+<br><br>
 
-
+Set the variable type to "NglSimpleLayerStackNN".
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/01_%E5%A4%89%E6%95%B0%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%97%E3%82%92NglSImpleLayerStackNN%E3%81%AB%E8%A8%AD%E5%AE%9A.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/02_BeginPlay%E3%81%A7NglSimpleLayerStackNN%E3%82%92%E7%94%9F%E6%88%90%E3%81%97%E3%81%A6%E5%A4%89%E6%95%B0%E3%81%AB%E3%82%BB%E3%83%83%E3%83%88.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/03_NN%E3%82%92TrainingMode%E3%81%AB%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%A6%E5%AD%A6%E7%BF%92%E4%BF%82%E6%95%B0%E3%82%92%E8%A8%AD%E5%AE%9A.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/04_NN%E3%81%ABXOR%E7%94%A8%E3%81%AB%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%923%E3%81%A4%E8%BF%BD%E5%8A%A0.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/05_XOR%E3%82%92%E5%AD%A6%E7%BF%92%E3%81%99%E3%82%8BTraining%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/06_XOR%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E5%8F%97%E3%81%91%E5%8F%96%E3%81%A3%E3%81%A6NN%E3%81%A7%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8BPredictionTest%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/07_%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%82%88%E3%81%86%E3%81%ABTextRenderActor%E3%82%924%E3%81%A4%E9%85%8D%E7%BD%AE.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_Tick%E3%81%A7Training%E9%96%A2%E6%95%B0%E3%81%AE%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%97%E3%81%A8NN%E3%81%AE%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%82%92%E8%A1%A8%E7%A4%BA.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_0_%E8%A9%B3%E7%B4%B0A.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_0_%E8%A9%B3%E7%B4%B0B.png )
-![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/09_EndPlay%E3%81%A7NN%E3%82%92Json%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B.png )
+<br><br>
 
+Next, it creates NglSimpleLayerStackNN in the BeginPlay event and sets it to the variable "neuralNetwork".
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/02_BeginPlay%E3%81%A7NglSimpleLayerStackNN%E3%82%92%E7%94%9F%E6%88%90%E3%81%97%E3%81%A6%E5%A4%89%E6%95%B0%E3%81%AB%E3%82%BB%E3%83%83%E3%83%88.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/03_NN%E3%82%92TrainingMode%E3%81%AB%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%A6%E5%AD%A6%E7%BF%92%E4%BF%82%E6%95%B0%E3%82%92%E8%A8%AD%E5%AE%9A.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/04_NN%E3%81%ABXOR%E7%94%A8%E3%81%AB%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%923%E3%81%A4%E8%BF%BD%E5%8A%A0.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/05_XOR%E3%82%92%E5%AD%A6%E7%BF%92%E3%81%99%E3%82%8BTraining%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/06_XOR%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E5%8F%97%E3%81%91%E5%8F%96%E3%81%A3%E3%81%A6NN%E3%81%A7%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8BPredictionTest%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/07_%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%82%88%E3%81%86%E3%81%ABTextRenderActor%E3%82%924%E3%81%A4%E9%85%8D%E7%BD%AE.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_Tick%E3%81%A7Training%E9%96%A2%E6%95%B0%E3%81%AE%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%97%E3%81%A8NN%E3%81%AE%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%82%92%E8%A1%A8%E7%A4%BA.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_0_%E8%A9%B3%E7%B4%B0A.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_0_%E8%A9%B3%E7%B4%B0B.png )
+<br><br>
+
+
+![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/09_EndPlay%E3%81%A7NN%E3%82%92Json%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B.png )
+<br><br>
 
