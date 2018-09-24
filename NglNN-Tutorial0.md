@@ -1,6 +1,6 @@
 # Approximation of XOR function
 
-Let's approximate the XOR function using the neural network plug-in. <br> In this tutorial we will have a level blue print with a neural network object to learn.<br><br>
+Let's approximate the XOR function using the neural network plug-in. <br> In this tutorial, LevelBlueprint maintains neural network objects and performs learning.<br><br>
 
 Add a variable to the level blue print. The variable name is arbitrary, but this time it is "neuralNetwork".
 
@@ -24,11 +24,15 @@ And set the learning coefficient to 0.01 with the SetLearningRate function.
 <br><br>
 
 Construct a three layer neural network for 2 input 1 output XOR function. <br>
-We add 2 input 4 output Affine layer, 4 input / output Sigmoid layer, 4 input 1 output Affine layer to "neuralNetwork" in order.
+We add 2 input 4 output Affine layer, 4 input / output Sigmoid layer, 4 input 1 output Affine layer to "neuralNetwork" in order.<br>
+If you right click on the Blueprint editor and search for "createngl", several layer generation functions appear in the candidates.<br>
+Use CreateNglAffineLayer and CreateNglSigmoidLayer to create layers with necessary input and output, add them from input side to output side using AddLayer function.<br>
+With the above, we have constructed a neural network that calculates one output data from two input data. Next we will implement a script to let this network learn XOR function.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/04_NN%E3%81%ABXOR%E7%94%A8%E3%81%AB%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%923%E3%81%A4%E8%BF%BD%E5%8A%A0.png )
 <br><br>
 
+Add "Training" function to LevelBlueprint. The Training function creates two float arrays to learn neuralNetwork. The first array is the two inputs of XOR. Obtain two random boolean values ​​and convert it to a float value of 0 or 1 as an element. The second array is teacher data which is the output of XOR. We use the XOR result of the two elements of the first array. Then input the two arrays into the Train function and execute learning. In short it lets me learn as many times as two random boolean values ​​and their XOR results are desirable.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/05_XOR%E3%82%92%E5%AD%A6%E7%BF%92%E3%81%99%E3%82%8BTraining%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
 <br><br>
