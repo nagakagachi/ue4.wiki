@@ -68,3 +68,19 @@ Finally, in the EndPlay event, save neuralNetwork's layer structure and learning
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/09_EndPlay%E3%81%A7NN%E3%82%92Json%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B.png )
 <br><br>
 
+At the beginning, it will be output similar to XOR but not similar.
+
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/10_%E5%AE%9F%E8%A1%8C%E5%88%9D%E6%9C%9F.png)
+<br><br>
+
+When Training is executed many times by Tick, it gradually becomes output similar to XOR.
+
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/11_%E5%AE%9F%E8%A1%8C%E4%B8%AD%E6%9C%9F.png)
+<br><br>
+
+Eventually I will learn the same output as XOR.
+
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/12_%E5%AE%9F%E8%A1%8C%E5%BE%8C%E6%9C%9F.png)
+<br><br>
+
+
