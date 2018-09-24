@@ -42,10 +42,13 @@ Add "PredictionTest" function to LevelBlueprint and implement processing to calc
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/06_XOR%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E5%8F%97%E3%81%91%E5%8F%96%E3%81%A3%E3%81%A6NN%E3%81%A7%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8BPredictionTest%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A3%85.png )
 <br><br>
 
+We create four TextRender for debug display of learning result. 
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/07_%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%82%88%E3%81%86%E3%81%ABTextRenderActor%E3%82%924%E3%81%A4%E9%85%8D%E7%BD%AE.png )
 <br><br>
 
+Display the result of letting the neural network calculate several input patterns with TextRender.
+Run the **Training function** in the **Tick** event and display the result of **PredictionTest function** in TextRender (below figure). We execute Prediction function with 4 patterns of [0, 0], [1, 0], [0, 1], [1, 1].
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/08_Tick%E3%81%A7Training%E9%96%A2%E6%95%B0%E3%81%AE%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%97%E3%81%A8NN%E3%81%AE%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%82%92%E8%A1%A8%E7%A4%BA.png )
 <br><br>
