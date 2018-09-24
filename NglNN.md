@@ -20,7 +20,7 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 ## Class Reference
 ### Core Class
 #### NglSimpleLayerStackNN Class
-Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.
+Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.<br>The behavior of this class defaults to inference mode (not Train). <br> To execute learning with the generated class, switch to learning mode with "SetToTrainMode" method.<br>
 
 |Method|Summary|
 |:--|:--|
@@ -35,7 +35,7 @@ Construct a layer stack that stacks several neural network layers. <br>Inference
 |ResetInnerState()|reset inner states for all layers.This method is executed only for layers with internal state like GRU.|
 |SetToTrainMode()|enable training. reserve and setup inner data for trainning.|
 |SetToInferenceMode()|disable training. release internal memory reserved for training.|
-|IsTrainMode()|whether training is enabled|
+|IsTrainMode()|whether training is enabled. **default is False**.|
 |SetLearningRate( *rate* )|set learning rate. default is 0.001. learning proceeds faster if the value is increased, but the risk of divergence also increases.|
 |GetLearningRate()|get current learning rate.|
 |SetL2RegularizationRate( *rate* )|set L2 regularization rate. default is 0.0. larger values ​​can suppress overfitting, but there is a possibility that expressiveness will be reduced.|
