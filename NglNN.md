@@ -20,7 +20,7 @@ memo : https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
 ## Class Reference
 ### Core Class
 #### NglSimpleLayerStackNN Class
-Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.<br>The behavior of this class defaults to inference mode (not Train). <br> To execute learning with the generated class, switch to learning mode with "SetToTrainMode" method.<br>
+Construct a layer stack that stacks several neural network layers. <br>Inference is executed by propagating data from the input side to the output side of the layer stack.<br>The behavior of this class defaults to **inference mode (not Train)**. <br> To execute learning with the generated class, switch to learning mode with "SetToTrainMode" method.<br>
 
 |Method|Summary|
 |:--|:--|
