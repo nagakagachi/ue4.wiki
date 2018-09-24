@@ -17,13 +17,14 @@ Generate NglSimpleLayerStackNN  and set it to the variable "neuralNetwork" in th
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/02_BeginPlay%E3%81%A7NglSimpleLayerStackNN%E3%82%92%E7%94%9F%E6%88%90%E3%81%97%E3%81%A6%E5%A4%89%E6%95%B0%E3%81%AB%E3%82%BB%E3%83%83%E3%83%88.png )
 <br><br>
 
-Change to Training Mode with "SetToTrainMode" function (default is inference mode).
+Change to Training Mode with "SetToTrainMode" function (default is inference mode).<br>
 And set the learning coefficient to 0.01 with the SetLearningRate function.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/03_NN%E3%82%92TrainingMode%E3%81%AB%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%A6%E5%AD%A6%E7%BF%92%E4%BF%82%E6%95%B0%E3%82%92%E8%A8%AD%E5%AE%9A.png )
 <br><br>
 
-Construct a three layer neural network for 2 input 1 output XOR function. We add 2 input 4 output Affine layer, 4 input / output Sigmoid layer, 4 input 1 output Affine layer to "neuralNetwork" in order.
+Construct a three layer neural network for 2 input 1 output XOR function. <br>
+We add 2 input 4 output Affine layer, 4 input / output Sigmoid layer, 4 input 1 output Affine layer to "neuralNetwork" in order.
 
 ![]( https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/04_NN%E3%81%ABXOR%E7%94%A8%E3%81%AB%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%923%E3%81%A4%E8%BF%BD%E5%8A%A0.png )
 <br><br>
