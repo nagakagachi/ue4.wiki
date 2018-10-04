@@ -68,8 +68,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
+|CreateNglReluLayer(*inputSize*)|static method for create Layer. initialize layer with input size. output size is same as input.|
 
 
 #### NglSigmoidLayer Class 
@@ -79,8 +78,7 @@ https://en.wikipedia.org/wiki/Sigmoid_function
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
+|CreateNglSigmoidLayer(*inputSize*)|static method for create Layer. initialize layer with input size. output size is same as input.|
 
 
 #### NglTanhLayer Class 
@@ -90,8 +88,7 @@ hyperbolic tangent.
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
+|CreateNglTanhLayer(*inputSize*)|static method for create Layer. initialize layer with input size. output size is same as input.|
 
 
 #### NglSoftplusLayer Class 
@@ -101,8 +98,7 @@ https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Softplus
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
+|CreateNglSoftplusLayer(*inputSize*)|static method for create Layer. initialize layer with input size. output size is same as input.|
 
 
 #### NglSoftmaxLayer Class 
@@ -111,8 +107,7 @@ https://en.wikipedia.org/wiki/Softmax_function.
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(*inputSize*)|initialize layer with input size. output size is same as input.|
+|CreateNglSoftmaxLayer(*inputSize*)|static method for create Layer. initialize layer with input size. output size is same as input.|
 
 
 #### NglAffineLayer Class 
@@ -123,8 +118,7 @@ output[*outputSize*] = W * input[*inputSize*] .
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
+|CreateNglAffineLayer(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|static method for create Layer. initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 
 #### NglGruLayer Class 
@@ -137,8 +131,7 @@ https://en.wikipedia.org/wiki/Gated_recurrent_unit
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
+|CreateNglGruLayer(<br>*inputSize*,<br>*outputSize*,<br>*isRandomWeight*<br>)|static method for create Layer. initialize with input and output neuron count.<br>if *isRandomWeight* is true, weights are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 
 #### NglConvolutionalLayer Class 
@@ -150,8 +143,7 @@ https://en.wikipedia.org/wiki/Convolutional_neural_network
 
 |Method|Summary|
 |:--|:--|
-|Create()|static method. create Instance of this class.|
-|Initialize(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output. <br><br>*kernelRadiusShape* is the radius of the kernel. If 2x2 is specified for the radius, it becomes 3x3 kernel. If 3x2x1 is specified as the radius, it becomes a 5x3x1 kernel. The number of dimensions of *kernelRadiusShape* should match *InputShape*.<br> The number of kernels in CNN is determined by the number of dimensions of *inputShape* and *outputShape*. for example, if *inputShape*=16x16, *outputShape*=14x14x3, three kernels are created. in the case of *inputShape*=16×16, *outputShape*=14×14×6, it becomes 6. <br><br>*strideShape* is the step size of kernel movement in each dimension. the number of dimensions of *kernelRadiusShape* should match *Input Shape*. if you want to apply the kernel shifted by 1 element in the x direction and 2 elements in the y direction for 2 dimensional input, specify 1x2 as *strideShape*.<br><br>if *isRandomWeight* is true, weights of kernel are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
+|CreateNglConvolutionalLayer(<br>*inputShape*,<br>*outputShape*,<br>*kernelRadiusShape*,<br>*strideShape*,<br>*isRandomWeight*<br>)|static method for create Layer. each shape specifies the shape of the one-dimensional array to be processed. if *inputShape* is 16x16 and *outputShape* is 14x14x3, input of 256 element array is treated as 16x16 2-dimensional array, CNN processing is applied, 14x14x3 3-dimensional array is calculated and 588 element array is output. <br><br>*kernelRadiusShape* is the radius of the kernel. If 2x2 is specified for the radius, it becomes 3x3 kernel. If 3x2x1 is specified as the radius, it becomes a 5x3x1 kernel. The number of dimensions of *kernelRadiusShape* should match *InputShape*.<br> The number of kernels in CNN is determined by the number of dimensions of *inputShape* and *outputShape*. for example, if *inputShape*=16x16, *outputShape*=14x14x3, three kernels are created. in the case of *inputShape*=16×16, *outputShape*=14×14×6, it becomes 6. <br><br>*strideShape* is the step size of kernel movement in each dimension. the number of dimensions of *kernelRadiusShape* should match *Input Shape*. if you want to apply the kernel shifted by 1 element in the x direction and 2 elements in the y direction for 2 dimensional input, specify 1x2 as *strideShape*.<br><br>if *isRandomWeight* is true, weights of kernel are initialized with random (*He* normal initialization), otherwise they are initialized with zeros.|
 
 ## Tutorials
 [Tutorial: XOR Function](https://github.com/nagakagachi/ue4/wiki/NglNN-Tutorial0)
