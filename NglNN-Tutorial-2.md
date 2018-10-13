@@ -19,12 +19,17 @@ In this tutorial "action" is represented by index. "Move to the left" is **0**, 
 
 ## State
 
+## Reward
+
+## Q-Function approximated by neural network
 
 ## Construct Neural Network
 
+## Training
 
-## Create State
+### Experience Replay
 
+### Update Q-Function
 
 ## 
 
