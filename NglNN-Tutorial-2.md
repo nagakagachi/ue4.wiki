@@ -30,7 +30,7 @@ The state of PONG perceived by the agent is the following three three dimensiona
 Actually it is not a separate vector but as a concatenated ***nine dimensional vector***. <br>
 
 ## Action
-Pong's agent has **two** Actions, moving right and left. <br>
+PONG's agent has **two** Actions, moving right and left. <br>
 
 In this tutorial "action" is represented by index. "Move to the left" is **0**, "Move to the right" is **1**. <br>
 
