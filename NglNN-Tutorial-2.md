@@ -17,25 +17,22 @@ For further explanation please refer to the literature such as **Deep-Q-Network*
 # Pong AI
 
 ## State
-The state of PONG perceived by the agent is the following three 3 dimensional vector. <br><br>
-
+The state of PONG perceived by the agent is the following three 3 dimensional vector. <br>
 1. Agent position (vector 3)
 1. Ball position (vector 3)
 1. Ball speed (vector 3)
-<br>
+
 Actually it is not a separate vector but as a concatenated ***9 dimensional vector***. <br>
 
 ## Action
 Pong's agent has **2** Actions, moving right and left. <br>
+
 In this tutorial "action" is represented by index. "Move to the left" is **0**, "Move to the right" is **1**. <br>
 
 ## Reward
 There are two rewards to the agent as follows. <br>
-
 1. A negative reward when the ball enters behind the agent.
 1. The reward in which the distance between the agent and the ball multiplied by a small negative coefficient.
-
-<br>
 
 **1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br>
 
