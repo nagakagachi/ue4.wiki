@@ -1,14 +1,19 @@
 In this tutorial, we will implement Q learning (a type of reinforcement learning) using a neural network.<br>
-In Q-Learning by a neural network, we approximate the Q function with a neural network. <br>
+In Q-Learning by a neural network, we approximate the Action-Value function with a neural network. <br>
 As a sample we build ***PONG*** AI with Q Learning. <br>
 
 # About Q Learning
 When applying "Q learning" to problems, first define the "State" of the environment, "Action" taken by the agent, and "Reward" to the agent. "State" is vectorized information of the world observed by the agent. "Action" is an action that influences the world from an agent. "Reward" is for agents to conduct immediate evaluation of state and behavior. <br><br>
 
-The Q function evaluates how good it is to take actions that are agents are in the long term. For example, if you want to reach the goal with the smallest possible cost and a short time, you can think of which route you should choose between a route with a short distance but a very large cost and a route with a long distance but a low cost.　Q learning is a reinforcement learning method that acquires a better Q function through trial and error. <br><br>
+The Action-Value function evaluates how good it is to take actions that are agents are in the long term. For example, if you want to reach the goal with the smallest possible cost and a short time, you can think of which route you should choose between a route with a short distance but a very large cost and a route with a long distance but a low cost.　Q learning is a reinforcement learning method that acquires a better Action-Value function through trial and error. <br><br>
 
-One method of implementing the Q function is table method. This is to remember all past states-actions and update the evaluation values ​​of each state-action set. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Q function in another form was devised.
-One way to approximate the Q function with a neural network is to use it. <br><br>
+The Action-Value function in the case where the behavior a (t) is selected in the state s (t) and the optimal action is continued after the state s (t + 1) after the transition is defined as follows. <br>
+
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3%E6%9C%80%E9%81%A9%E6%96%B9%E7%A8%8B%E5%BC%8F_%E6%95%B0%E5%BC%8F.gif)
+
+One method of implementing the Action-Value function is table method. This is to remember all past states-actions and update the evaluation values ​​of each state-action set. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Action-Value function in another form was devised.
+One way to approximate the Action-Value function with a neural network is to use it. <br><br>
+
 
 For further explanation please refer to the literature such as **Deep-Q-Network**. <br><br>
 
@@ -36,7 +41,8 @@ There are two rewards to the agent as follows. <br>
 
 **1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br>
 
-## Q-Function approximated by neural network
+## Action-Value function approximated by neural network
+Approximate the Action-Value function by a neural network whose input is the "state" vector and the output is the "value of each action" vector in that state. <br>
 
 ## Construct Neural Network
 
@@ -44,7 +50,7 @@ There are two rewards to the agent as follows. <br>
 
 ### Experience Replay
 
-### Update Q-Function
+### Update Action-Value function
 
 ## 
 
