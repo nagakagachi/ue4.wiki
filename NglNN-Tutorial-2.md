@@ -22,15 +22,15 @@ For further explanation please refer to the literature such as **Deep-Q-Network*
 # Pong AI
 
 ## State
-The state of PONG perceived by the agent is the following three 3 dimensional vector. <br>
+The state of PONG perceived by the agent is the following three three dimensional vector. <br>
 1. Agent position (vector 3)
 1. Ball position (vector 3)
 1. Ball speed (vector 3)
 
-Actually it is not a separate vector but as a concatenated ***9 dimensional vector***. <br>
+Actually it is not a separate vector but as a concatenated ***nine dimensional vector***. <br>
 
 ## Action
-Pong's agent has **2** Actions, moving right and left. <br>
+Pong's agent has **two** Actions, moving right and left. <br>
 
 In this tutorial "action" is represented by index. "Move to the left" is **0**, "Move to the right" is **1**. <br>
 
