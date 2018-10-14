@@ -13,7 +13,7 @@ The Action-Value function in the case where the behavior a (t) is selected in th
 
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3%E6%9C%80%E9%81%A9%E6%96%B9%E7%A8%8B%E5%BC%8F_%E6%95%B0%E5%BC%8F.gif)
 
-One method of implementing the Action-Value function is table method. This is to remember all past states-actions and update the evaluation values ​​of each state-action set. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Action-Value function in another form was devised.
+One method of implementing the Action-Value function is table method. This is a method of evaluating the Action-Value by storing all the state and action, state transition, and reward in a table. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Action-Value function in another form was devised.
 One way to approximate the Action-Value function with a neural network is to use it. <br><br>
 
 
