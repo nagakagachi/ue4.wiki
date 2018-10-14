@@ -3,21 +3,31 @@ In Q-Learning by a neural network, we approximate the Q function with a neural n
 As a sample we build ***PONG*** AI with Q Learning. <br>
 
 # About Q Learning
-In applying Q learning to problems, we first define the "state" of the environment and the "action" taken by the agent. "State" is a vectorized information of the world observed by the agent. "Action" is the behavior that affects the world from the agent. <br><br>
+When applying "Q learning" to problems, first define the "State" of the environment, "Action" taken by the agent, and "Reward" to the agent. "State" is vectorized information of the world observed by the agent. "Action" is an action that influences the world from an agent. "Reward" is for agents to conduct immediate evaluation of state and behavior. <br><br>
 
-The Q function evaluates how good it is to select an action in a state. For example, in a state where an enemy is nearby, behavior that departs from the enemy may be better than an action that approaches the enemy.　Q learning is a reinforcement learning method that acquires a better Q function through trial and error. <br><br>
-In the Q learning using the neural network, the Q function is approximated by a neural network. <br><br>
+The Q function evaluates how good it is to take actions that are agents are in the long term. For example, if you want to reach the goal with the smallest possible cost and a short time, you can think of which route you should choose between a route with a short distance but a very large cost and a route with a long distance but a low cost.　Q learning is a reinforcement learning method that acquires a better Q function through trial and error. <br><br>
+
+One method of implementing the Q function is table method. This is to remember all past states - actions and update the evaluation values ​​of each state - action set. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Q function in another form was devised.
+One way to approximate the Q function with a neural network is to use it. <br><br>
+
 For further explanation please refer to the literature such as **Deep-Q-Network**. <br><br>
 
-***Note: It takes a very long time to learn the sample PONG-AI (over 30 minutes)***
+***Note: It takes a very long time to learn the sample PONG-AI (over 1 hour)***
 
 # Pong AI
 
 ## Action
-Pong's agent has two Actions, moving right and left. <br>
+Pong's agent has **2** Actions, moving right and left. <br>
 In this tutorial "action" is represented by index. "Move to the left" is **0**, "Move to the right" is **1**. <br>
 
 ## State
+The state of PONG perceived by the agent is the following three 3 dimensional vector. <br><br>
+
+1. Agent position (vector 3)
+1. Ball position (vector 3)
+1. Ball speed (vector 3)
+<br>
+Actually it is not a separate vector but as a concatenated **9 dimensional vector**. <br>
 
 ## Reward
 
