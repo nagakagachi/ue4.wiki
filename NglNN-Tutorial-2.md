@@ -1,3 +1,5 @@
+***Note: It takes a very long time to learn the sample PONG-AI (over 1 hour)*** <br>
+
 In this tutorial, we will implement Q learning (a type of reinforcement learning) using a neural network.<br>
 In Q-Learning by a neural network, we approximate the Action-Value function with a neural network. <br>
 As a sample we build ***PONG*** AI with Q Learning. <br>
@@ -17,12 +19,10 @@ One way to approximate the Action-Value function with a neural network is to use
 
 For further explanation please refer to the literature such as **Deep-Q-Network**. <br><br>
 
-***Note: It takes a very long time to learn the sample PONG-AI (over 1 hour)***
-
 # Pong AI
 
 ## State
-The state of PONG perceived by the agent is the following three three dimensional vector. <br>
+The state of PONG perceived by the agent is the following three dimensional vectors. <br>
 1. Agent position (vector 3)
 1. Ball position (vector 3)
 1. Ball speed (vector 3)
