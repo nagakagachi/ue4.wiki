@@ -16,8 +16,7 @@ The Action-Value function in the case where the action **a(t)** is selected in t
 One method of implementing the Action-Value function is table method. This is a method of evaluating the Action-Value by storing all the state and action, state transition, and reward in a table. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Action-Value function in another form was devised.
 One way to approximate the Action-Value function with a neural network is to use it. <br><br>
 
-
-For further explanation please refer to the literature such as **Deep-Q-Network**. <br><br>
+For further explanation please refer to the literature such as **Deep-Q-Network**. <br>
 
 # Pong AI
 
@@ -50,6 +49,7 @@ When entering the current state, this network outputs the long-term value of sel
 
 
 ## Construct Neural Network
+Construct a 17-layer neural network as shown in the figure below. As described above, the input is 9-dimensional and the output is 2-dimensional . (See "Construct" function in **BP_AI_Q** blueprint.)
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E3%83%AC%E3%82%A4%E3%83%A4%E6%A7%8B%E9%80%A0.png)
 
 ## Training
