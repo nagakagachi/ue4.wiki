@@ -45,7 +45,7 @@ There are two rewards to the agent as follows. <br>
 Approximate the Action-Value function by a neural network whose input is the "state" vector and the output is the "value of each action" vector in that state. <br>
 The structure overview of the neural network constructed in this tutorial is shown in the figure below.
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A7%8B%E9%80%A0%E5%9B%B3.png)
-When entering the current state, this network outputs the value of each action (move to the right, move to the left). The purpose of this tutorial is to find such a network by learning.<br>
+When entering the current state, this network outputs the long-term value of selecting each action (move to the right, move to the left). The purpose of this tutorial is to find such a network by learning. <br>
 
 
 ## Construct Neural Network
