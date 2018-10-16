@@ -39,7 +39,8 @@ There are two rewards to the agent as follows. <br>
 1. A negative reward when the ball enters behind the agent.
 1. The reward in which the distance between the agent and the ball multiplied by a small negative coefficient.
 
-**1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br>
+**1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br><br>
+**Note : Remuneration adopted in this tutorial is only an example, and better rewards are also considered.** <br>
 
 ## Action-Value function approximated by neural network
 Approximate the Action-Value function by a neural network whose input is the "state" vector and the output is the "value of each action" vector in that state. <br>
