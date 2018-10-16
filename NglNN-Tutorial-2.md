@@ -9,7 +9,7 @@ When applying "Q learning" to problems, first define the "State" of the environm
 
 The Action-Value function evaluates how good it is to take actions that are agents are in the long term. For example, if you want to reach the goal with the smallest possible cost and a short time, you can think of which route you should choose between a route with a short distance but a very large cost and a route with a long distance but a low cost.　Q learning is a reinforcement learning method that acquires a better Action-Value function through trial and error. <br><br>
 
-The Action-Value function in the case where the behavior a (t) is selected in the state s (t) and the optimal action is continued after the state s (t + 1) after the transition is defined as follows. <br>
+The Action-Value function in the case where the action **a(t)** is selected in the state **s(t)** and the optimal action is continued after the state **s(t + 1)** after the transition is defined as follows. (Gamma is a Discount Factor for future remuneration.)<br>
 
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3%E6%9C%80%E9%81%A9%E6%96%B9%E7%A8%8B%E5%BC%8F_%E6%95%B0%E5%BC%8F.gif)
 
