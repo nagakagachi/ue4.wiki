@@ -5,7 +5,7 @@ In Q-Learning by a neural network, we approximate the Action-Value function with
 As a sample we build ***PONG*** AI with Q Learning. <br>
 
 # About Q Learning
-When applying "Q learning" to problems, first define the "State" of the environment, "Action" taken by the agent, and "Reward" to the agent. "State" is vectorized information of the world observed by the agent. "Action" is an action that influences the world from an agent. "Reward" is for agents to conduct immediate evaluation of state and behavior. <br><br>
+When applying "Q learning" to problems, first define the "State" of the environment, "Action" taken by the agent, and "Reward" to the agent. "State" is vectorized information of the world observed by the agent. "Action" is an action that influences the world from an agent. "Reward" is an immediate evaluation of state transitions caused by selecting Action in a State <br><br>
 
 The Action-Value function evaluates how good it is to take actions that are agents are in the long term. For example, if you want to reach the goal with the smallest possible cost and a short time, you can think of which route you should choose between a route with a short distance but a very large cost and a route with a long distance but a low cost.　Q learning is a reinforcement learning method that acquires a better Action-Value function through trial and error. <br><br>
 
