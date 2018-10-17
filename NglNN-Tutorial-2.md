@@ -22,9 +22,9 @@ For further explanation please refer to the literature such as **Deep-Q-Network*
 
 ## State
 The state of PONG perceived by the agent is the following three dimensional vectors. <br>
-1. Agent position (vector 3)
-1. Ball position (vector 3)
-1. Ball speed (vector 3)
+1. Position of Agent(vector 3)
+1. **Relative Position** of the Ball. (vector 3)
+1. **Relative Velocity** of the Ball. (vector 3)
 
 Actually it is not a separate vector but as a concatenated ***nine dimensional vector***. <br>
 
