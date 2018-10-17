@@ -22,23 +22,32 @@ For further explanation please refer to the literature such as **Deep-Q-Network*
 
 ## State
 The state of PONG perceived by the agent is the following three dimensional vectors. <br>
-1. Position of Agent(vector 3)
-1. **Relative Position** of the Ball. (vector 3)
-1. **Relative Velocity** of the Ball. (vector 3)
+1. Position of Agent (vector 3)
+1. Position of the Ball **on Agent Basis** (vector 3)
+1. Velocity of the Ball **on Agent Basis** (vector 3)
 
 Actually it is not a separate vector but as a concatenated ***nine dimensional vector***. <br>
+(See below in EventGraph of "BP_AI_Q" blueprint.)
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E7%8A%B6%E6%85%8B%E8%A8%88%E7%AE%97.png)
+
 
 ## Action
 PONG's agent has **two** Actions, moving right and left. <br>
-
 In this tutorial "action" is represented by index. "Move to the left" is **0**, "Move to the right" is **1**. <br>
+(See below in EventGraph of "BP_AI_Q" blueprint.)
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E8%A1%8C%E5%8B%95%E8%A8%88%E7%AE%97.png)
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E8%A1%8C%E5%8B%95%E5%AE%9F%E8%A1%8C.png)
+
 
 ## Reward
 There are two rewards to the agent as follows. <br>
 1. A negative reward when the ball enters behind the agent.
 1. The reward in which the distance between the agent and the ball multiplied by a small negative coefficient.
 
-**1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br><br>
+**1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br>
+(See below in EventGraph of "BP_AI_Q" blueprint.)
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E5%A0%B1%E9%85%AC%E8%A8%88%E7%AE%97.png)
+<br><br>
 **Note : Remuneration adopted in this tutorial is only an example, and better rewards are also considered.** <br>
 
 ## Action-Value function approximated by neural network
@@ -55,8 +64,12 @@ Construct a 17-layer neural network as shown in the figure below. As described a
 ## Training
 
 ### Experience Replay
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_AddExperience.png)
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_FetchExperience.png)
+
 
 ### Update Action-Value function
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E5%AD%A6%E7%BF%92.png)
 
 ## 
 
