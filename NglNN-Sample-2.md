@@ -16,7 +16,7 @@ The Action-Value function in the case where the action **a(t)** is selected in t
 One method of implementing the Action-Value function is table method. This is a method of evaluating the Action-Value by storing all the state and action, state transition, and reward in a table. This method is simple, but the table size explosively increases according to the number of states and action types. Moreover, it can not cope when the state or action is not a discrete value but continuous. Therefore, a method to approximate the Action-Value function in another form was devised.
 One way to approximate the Action-Value function with a neural network is to use it. <br><br>
 
-For further explanation please refer to the literature such as **Deep-Q-Network**. <br>
+For further explanation please refer to the literature such as **Deep Q Network**. <br>
 
 # Pong AI
 Please refer to **BP_AI_Q** blueprint of sample project for concrete implementation.
@@ -65,6 +65,7 @@ Construct a 17-layer neural network as shown in the figure below. As described a
 ## Training
 
 ### Experience Replay
+This sample uses the technique "Experience Replay". "Experience" obtained by trial and error of agent is pooled in memory once, and use "Experience" randomly sampled from memory for learning. When using experiences in the order of acquisition, there is a high possibility of becoming a local solution (see Deep Q Network).
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_AddExperience.png)
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_FetchExperience.png)
 
