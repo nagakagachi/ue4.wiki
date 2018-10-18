@@ -1,3 +1,5 @@
+# Approximation of Q Learning by neural network
+
 ***Note: It takes a very long time to learn the sample PONG-AI (over 1 hour)*** <br>
 
 In this tutorial, we will implement Q learning (a type of reinforcement learning) using a neural network.<br>
