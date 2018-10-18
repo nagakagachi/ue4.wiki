@@ -64,9 +64,15 @@ Construct a 17-layer neural network as shown in the figure below. As described a
 
 ## Training
 
+### Epsilon-Greedy Algorithm
+If the agent always selects Action according to Action-Value function, the environment search for learning becomes insufficient. So let the agent make a random Action selection that does not conform to Action-Value function with a certain probability **ε**. The probability **ε** corresponds to the variable "actionEpsilon" in the Blueprint. <br>
+
 ### Experience Replay
-This sample uses the technique "Experience Replay". "Experience" obtained by trial and error of agent is pooled in memory once, and use "Experience" randomly sampled from memory for learning. When using experiences in the order of acquisition, there is a high possibility of becoming a local solution (see Deep Q Network).
+This sample uses the technique "Experience Replay". "Experience" obtained by trial and error of agent is pooled in memory once, and use "Experience" randomly sampled from memory for learning. When using experiences in the order of acquisition, there is a high possibility of becoming a local solution (see Deep Q Network). <br>
+For the process of adding experience to memory see *AddExperience* function.
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_AddExperience.png)
+
+For details on processing to obtain random experience from memory, see FetchExperience function. <br>
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_FetchExperience.png)
 
 
