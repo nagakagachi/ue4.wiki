@@ -77,6 +77,7 @@ For details on processing to obtain random experience from memory, see FetchExpe
 
 
 ### Update Action-Value function
+The UpdateActionValue function updates the Action-Value function (approximated by a neural network) using the experience acquired with the FetchExperience function. <br>
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E5%AD%A6%E7%BF%92.png)
 
 ## 
