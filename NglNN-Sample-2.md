@@ -1,7 +1,7 @@
 ***Note: It takes a very long time to learn the sample PONG-AI (over 1 hour)*** <br>
 
 In this tutorial, we will implement Q learning (a type of reinforcement learning) using a neural network.<br>
-In Q-Learning by a neural network, we approximate the "Action-Value function" with a neural network. <br>
+In Q Learning by a neural network, we approximate the "Action-Value function" with a neural network. <br>
 As a sample we build ***PONG*** AI with Q Learning. <br>
 
 # About Q Learning
