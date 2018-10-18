@@ -19,6 +19,7 @@ One way to approximate the Action-Value function with a neural network is to use
 For further explanation please refer to the literature such as **Deep-Q-Network**. <br>
 
 # Pong AI
+Please refer to **BP_AI_Q** blueprint of sample project for concrete implementation.
 
 ## State
 The state of PONG perceived by the agent is the following three dimensional vectors. <br>
