@@ -85,8 +85,12 @@ The UpdateActionValue function updates the Action-Value function (approximated b
 When you start the game, two agents start learning with trial and error. When the value of "Progress" reaches 100%, the learning is stopped and the driving by the acquired Action Value function starts. Although agents can only know simple rewards for action, they will take action to hit the ball by learning (although not perfect ...).
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_progress.png)
 
-##
+## Save Learned Network to Json
 
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E7%B5%82%E4%BA%86%E6%99%82Json%E3%82%BB%E3%83%BC%E3%83%96.png)
 
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E4%BF%9D%E5%AD%98%E3%81%95%E3%82%8C%E3%81%9FJson.png)
+
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E4%BF%9D%E5%AD%98%E3%81%95%E3%82%8C%E3%81%9FJson%E5%86%85%E5%AE%B9.png)
 
 
