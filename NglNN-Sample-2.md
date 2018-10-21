@@ -43,11 +43,10 @@ In this tutorial "action" is represented by index. "Move to the left" is **0**, 
 
 
 ## Reward
-There are two rewards to the agent as follows. <br>
+There are one rewards to the agent as follows. <br>
 1. A negative reward when the ball enters behind the agent.
-1. The reward in which the distance between the agent and the ball multiplied by a small negative coefficient.
 
-**1** is a reward for representing a game rule. **2** is an auxiliary reward to promote agent learning. <br>
+this is a reward for representing a game rule.  <br>
 (See below in EventGraph of "BP_AI_Q" blueprint.)
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E5%A0%B1%E9%85%AC%E8%A8%88%E7%AE%97.png)
 <br><br>
