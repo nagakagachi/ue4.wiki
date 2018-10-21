@@ -86,11 +86,12 @@ When you start the game, two agents start learning with trial and error. When th
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_progress.png)
 
 ## Save Learned Network to Json
-
+In this sample, processing to save the learned network in Json is also included. You can save file path to SaveJson function. By default it will be relative to the Saved folder. You can load the saved Json with the LoadJson function and build the network.
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E7%B5%82%E4%BA%86%E6%99%82Json%E3%82%BB%E3%83%BC%E3%83%96.png)
 
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E4%BF%9D%E5%AD%98%E3%81%95%E3%82%8C%E3%81%9FJson.png)
 
+The contents of the saved Json can be checked with a web browser etc. (See the figure below).
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E4%BF%9D%E5%AD%98%E3%81%95%E3%82%8C%E3%81%9FJson%E5%86%85%E5%AE%B9.png)
 
 
