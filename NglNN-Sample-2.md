@@ -81,8 +81,9 @@ For details on processing to obtain random experience from memory, see FetchExpe
 The UpdateActionValue function updates the Action-Value function (approximated by a neural network) using the experience acquired with the FetchExperience function. <br>
 ![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_%E5%AD%A6%E7%BF%92.png)
 
-## 
-
+## Run
+When you start the game, two agents start learning with trial and error. When the value of "Progress" reaches 100%, the learning is stopped and the driving by the acquired Action Value function starts. Although agents can only know simple rewards for action, they will take action to hit the ball by learning (although not perfect ...).
+![](https://github.com/nagakagachi/ue4/blob/master/Plugin/nglnn/publish/images/Q-Learning_progress.png)
 
 ##
 
